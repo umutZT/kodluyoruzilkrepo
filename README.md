@@ -8,6 +8,7 @@ Bu repo [Kodluyoruz](https://www.kodluyoruz.org/) Front-End Eğitiminde oluştur
 
 ```bash
 git clone [https://github.com/umutZT/kodluyoruzilkrepo.git](https://github.com/umutZT/kodluyoruzilkrepo.git)
+```
 
 ## Usage
 
